@@ -14,7 +14,7 @@
     "@coinbase/onchainkit": "^1.1.1",
     "@coinbase/x402": "^0.6.6",
     "@upstash/redis": "^1.35.6",
-    "next": "^15.2.2",
+    "next": "15.2.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-markdown": "^10.1.0",
